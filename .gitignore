@@ -1,0 +1,11 @@
+.env
+.env.*
+*.secret
+*secret*
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.bak
+node_modules/
+.wrangler/

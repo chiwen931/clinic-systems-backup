@@ -1,0 +1,154 @@
+[
+  {
+    "path": "scheduling/current/index.html",
+    "source": "workspace/goals/clinic-shift-scheduling-and-clock-in-system/files/強制掃QR版-待部署/index.html",
+    "original_sha256": "83b93703a7a4597de180e37b3982ddc934a2bdcd3921c8f6c38e77371434e9ec",
+    "backup_sha256": "ad6b11360b0f5decb9bd6a532fd027ca62051f6802040a7917ffcb88980313d1",
+    "redactions": 2,
+    "bytes": 652338
+  },
+  {
+    "path": "scheduling/current/worker.js",
+    "source": "workspace/goals/clinic-shift-scheduling-and-clock-in-system/files/強制掃QR版-待部署/worker.js",
+    "original_sha256": "e96b080f27392e5517b70810c3c7f59bd44d4d45b19d8a852eee0dca668b9e16",
+    "backup_sha256": "e96b080f27392e5517b70810c3c7f59bd44d4d45b19d8a852eee0dca668b9e16",
+    "redactions": 0,
+    "bytes": 10263
+  },
+  {
+    "path": "scheduling/current/部署說明.md",
+    "source": "workspace/goals/clinic-shift-scheduling-and-clock-in-system/files/強制掃QR版-待部署/部署說明.md",
+    "original_sha256": "dc44f0daf0d122772d957c9a074c90969179167002fa6167d90f5907d235870d",
+    "backup_sha256": "dc44f0daf0d122772d957c9a074c90969179167002fa6167d90f5907d235870d",
+    "redactions": 0,
+    "bytes": 6402
+  },
+  {
+    "path": "scheduling/rollback/index.html",
+    "source": "workspace/goals/clinic-shift-scheduling-and-clock-in-system/files/index.html",
+    "original_sha256": "44e7ed5678463f08979b976b2385d22e3afd28eb9ac40f5d0b8088c49f165932",
+    "backup_sha256": "33271ea820effce69563abf7e34506487b641f2f327aee4801a7afc834aaee9b",
+    "redactions": 2,
+    "bytes": 318095
+  },
+  {
+    "path": "scheduling/manuals/排班打卡系統-操作手冊.html",
+    "source": "workspace/goals/clinic-shift-scheduling-and-clock-in-system/files/排班打卡系統-操作手冊.html",
+    "original_sha256": "fe6846560b91bfc5dc97519b900516a134bcc58fefeb0cc75987dec409f11e14",
+    "backup_sha256": "fe6846560b91bfc5dc97519b900516a134bcc58fefeb0cc75987dec409f11e14",
+    "redactions": 0,
+    "bytes": 43765
+  },
+  {
+    "path": "scheduling/manuals/排班打卡系統-操作手冊.md",
+    "source": "workspace/goals/clinic-shift-scheduling-and-clock-in-system/files/排班打卡系統-操作手冊.md",
+    "original_sha256": "4c85dca3b2e982e3dd125bab31256fbfa2747426139775cb540908a4b1447970",
+    "backup_sha256": "4c85dca3b2e982e3dd125bab31256fbfa2747426139775cb540908a4b1447970",
+    "redactions": 0,
+    "bytes": 37723
+  },
+  {
+    "path": "scheduling/manuals/排班打卡系統-一般助理操作手冊.html",
+    "source": "workspace/goals/clinic-shift-scheduling-and-clock-in-system/files/排班打卡系統-一般助理操作手冊.html",
+    "original_sha256": "caa89ad1d34e480a91918cf994e6117ce24f8aed6717a289325b66cfdce09a54",
+    "backup_sha256": "caa89ad1d34e480a91918cf994e6117ce24f8aed6717a289325b66cfdce09a54",
+    "redactions": 0,
+    "bytes": 25544
+  },
+  {
+    "path": "scheduling/manuals/排班打卡系統-一般助理操作手冊.md",
+    "source": "workspace/goals/clinic-shift-scheduling-and-clock-in-system/files/排班打卡系統-一般助理操作手冊.md",
+    "original_sha256": "16e4cf3b5eb2b5c46713b8ac737f0e7c17b69f804cdb4d0b226e1c0d530fed5b",
+    "backup_sha256": "16e4cf3b5eb2b5c46713b8ac737f0e7c17b69f804cdb4d0b226e1c0d530fed5b",
+    "redactions": 0,
+    "bytes": 21395
+  },
+  {
+    "path": "scheduling/manuals/部署與驗證清單-2026-12-12.md",
+    "source": "workspace/goals/clinic-shift-scheduling-and-clock-in-system/files/部署與驗證清單-2026-12-12.md",
+    "original_sha256": "3670eeb684e7238aa414852c7cf4395705019d54aaed8bdcbc08db47ae30eda8",
+    "backup_sha256": "3670eeb684e7238aa414852c7cf4395705019d54aaed8bdcbc08db47ae30eda8",
+    "redactions": 0,
+    "bytes": 1924
+  },
+  {
+    "path": "inventory/current/index.htm",
+    "source": "workspace/goals/clinic-material-inventory-database/files/新增人員下拉選單版-待部署/index.htm",
+    "original_sha256": "855bf1a2fcd0af8052faaee5f6f082e1f34f1a2f34eba1f438840c31ee2e667c",
+    "backup_sha256": "0d9c7ee769580f96dfbec342cc026c4dc97bbc39c53560b1dbf616771a5066af",
+    "redactions": 3,
+    "bytes": 218702
+  },
+  {
+    "path": "inventory/current/worker.js",
+    "source": "workspace/goals/clinic-material-inventory-database/files/D1降讀取版-待確認後部署/worker.js",
+    "original_sha256": "e3a3525af35790139d08fb3ca498e4decad6d5ee90db2a8d23ca8bfeba56cc16",
+    "backup_sha256": "e3a3525af35790139d08fb3ca498e4decad6d5ee90db2a8d23ca8bfeba56cc16",
+    "redactions": 0,
+    "bytes": 35353
+  },
+  {
+    "path": "inventory/current/部署說明-D1降讀取15秒版.md",
+    "source": "workspace/goals/clinic-material-inventory-database/files/D1降讀取版-待確認後部署/部署說明.md",
+    "original_sha256": "d2ce4997cc51a468c58439558ba52788ef17702d925aec67c7198fba625c7ebd",
+    "backup_sha256": "d2ce4997cc51a468c58439558ba52788ef17702d925aec67c7198fba625c7ebd",
+    "redactions": 0,
+    "bytes": 2755
+  },
+  {
+    "path": "inventory/manuals/材料庫存系統-操作手冊.html",
+    "source": "workspace/goals/clinic-material-inventory-database/files/材料庫存系統-操作手冊.html",
+    "original_sha256": "f3c29309e478fc533db8ffe23502467593276a8409bc10dfeff1a680f9c88d61",
+    "backup_sha256": "f3c29309e478fc533db8ffe23502467593276a8409bc10dfeff1a680f9c88d61",
+    "redactions": 0,
+    "bytes": 24745
+  },
+  {
+    "path": "inventory/manuals/材料庫存系統-操作手冊.md",
+    "source": "workspace/goals/clinic-material-inventory-database/files/材料庫存系統-操作手冊.md",
+    "original_sha256": "2f89b70745cf45b1a872b12eaf2cb7627bea3a9c392422a26a6bbdfbd1e5b0b7",
+    "backup_sha256": "2f89b70745cf45b1a872b12eaf2cb7627bea3a9c392422a26a6bbdfbd1e5b0b7",
+    "redactions": 0,
+    "bytes": 20217
+  },
+  {
+    "path": "inventory/docs/材料庫存系統-問題審查報告-2026-12-11.md",
+    "source": "workspace/goals/clinic-material-inventory-database/files/材料庫存系統-問題審查報告-2026-12-11.md",
+    "original_sha256": "816978d24c4bc77391165ef0d942d4e82671cf63c99c77acb3d3966092431bc6",
+    "backup_sha256": "816978d24c4bc77391165ef0d942d4e82671cf63c99c77acb3d3966092431bc6",
+    "redactions": 0,
+    "bytes": 19640
+  },
+  {
+    "path": "inventory/docs/P0止血版-部署說明.md",
+    "source": "workspace/goals/clinic-material-inventory-database/files/P0止血版-部署說明.md",
+    "original_sha256": "4614b36c88ea50c466d51f752bdee3cacb4d28e30394c278db0223a95a6c20b7",
+    "backup_sha256": "4614b36c88ea50c466d51f752bdee3cacb4d28e30394c278db0223a95a6c20b7",
+    "redactions": 0,
+    "bytes": 3439
+  },
+  {
+    "path": "inventory/docs/三批修正-部署說明.md",
+    "source": "workspace/goals/clinic-material-inventory-database/files/三批修正-部署說明.md",
+    "original_sha256": "40153896cb685bcaad6ef6a0d9fbe5738b4dce3cf516944da45c546541302769",
+    "backup_sha256": "40153896cb685bcaad6ef6a0d9fbe5738b4dce3cf516944da45c546541302769",
+    "redactions": 0,
+    "bytes": 4058
+  },
+  {
+    "path": "inventory/docs/部署與驗證清單-2026-12-12.md",
+    "source": "workspace/goals/clinic-material-inventory-database/files/部署與驗證清單-2026-12-12.md",
+    "original_sha256": "28a40688426c7445c07167fd0573bcf8419984db992422e36a428f56146400ce",
+    "backup_sha256": "28a40688426c7445c07167fd0573bcf8419984db992422e36a428f56146400ce",
+    "redactions": 0,
+    "bytes": 1532
+  },
+  {
+    "path": "inventory/docs/週一部署決策清單-2026-12-14.md",
+    "source": "workspace/goals/clinic-material-inventory-database/files/週一部署決策清單-2026-12-14.md",
+    "original_sha256": "07d22183ef2dc50956f2c18eea8b93c69e287671ef5fd07f20b6c62a2c619fa8",
+    "backup_sha256": "07d22183ef2dc50956f2c18eea8b93c69e287671ef5fd07f20b6c62a2c619fa8",
+    "redactions": 0,
+    "bytes": 2505
+  }
+]
